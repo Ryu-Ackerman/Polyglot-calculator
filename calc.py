@@ -65,9 +65,9 @@ def a1_end(level, teacher):
                     
                     speaking = int(input('Enter the speaking: '))
                     overall += speaking
-                    ov = round(overall,1)
-                    lst.append(ov)
-                    print(f"{ov}%")
+                    rounded_overall = round(overall,1)
+                    lst.append(rounded_overall)
+                    print(f"{rounded_overall}%")
                     continue
 
                 except ValueError:
